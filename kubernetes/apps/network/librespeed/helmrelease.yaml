@@ -19,7 +19,7 @@ spec:
           *app :
             image:
               repository: ghcr.io/librespeed/speedtest
-              tag: latest@sha256:705744f487048f209b4e389312ea82d4d5c36a76db3e5123b97d4b1649b724b5
+              tag: latest@sha256:9e58291599b33eb2b2f7984d35e55e22fa0b256e09e0d1ed754353495d79f4af
             resources:
               requests:
                 cpu: 50m

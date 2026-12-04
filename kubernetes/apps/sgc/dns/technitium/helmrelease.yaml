@@ -115,7 +115,7 @@ spec:
             # ever serve inbound.
             image:
               repository: tailscale/tailscale
-              tag: v1.102.5@sha256:c507f3a2a6ab1cabd8d809b98edeb41edbd5c3fb6ad9632ffd098b4c7d0b4065
+              tag: v1.106.4@sha256:f35eb2bb8142b452a8f3bd04b163406200c3a28cb11437b539efdec9bad23a9c
             env:
               TS_STATE_DIR: /var/lib/tailscale
               # containerboot defaults to storing state in a kube Secret when it

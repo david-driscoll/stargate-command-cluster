@@ -42,7 +42,7 @@ spec:
           *app :
             image:
               repository: ghcr.io/koush/scrypted
-              tag: v0.144.1-noble-full@sha256:8bb29091d17b141ed6c2ae3d5cfaafbbb91420ff77e5bafd341518e205c91731
+              tag: v0.149.0-noble-full@sha256:a070dab1a3fe886cbb6f2cb343f8e76dbbc261c8fc5ed78c3f1de5dd6c4b46a6
             probes:
               startup:
                 enabled: true

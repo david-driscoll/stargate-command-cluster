@@ -76,7 +76,7 @@ spec:
           main:
             image:
               repository: mcr.microsoft.com/dotnet/sdk
-              tag: '10.0-noble@sha256:e1fc6e423f543119c406d24e2e687d67c569f18f04a37a8b0005d80ad0dcee80'
+              tag: '10.0-noble@sha256:75e4e163eab3277548a21815b44d3ac4aef3ecfd86150ab7543ba9074555dc2e'
               pullPolicy: IfNotPresent
             env:
               # Explicit in the manifest rather than inferred from the

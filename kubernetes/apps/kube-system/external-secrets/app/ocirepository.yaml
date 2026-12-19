@@ -10,6 +10,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 2.9.0
-    digest: sha256:3c542c7746c3ff1ab1a21c3acc7e5c0c0b48a5c651529a7c5220f3854048b393
+    tag: 3.0.0
+    digest: sha256:5dd124b65ae97d5196aab684427b79ee55d513036839d7e44a940d95c3ef3f86
   url: oci://ghcr.io/external-secrets/charts/external-secrets

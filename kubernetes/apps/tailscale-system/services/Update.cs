@@ -1,5 +1,5 @@
 #!/usr/bin/dotnet run
-#:package YamlDotNet@18.1.0
+#:package YamlDotNet@18.1.1
 #:package Spectre.Console@0.57.2
 #:package System.Net.Http.Json@10.*
 #:package Duende.IdentityModel@8.1.0
